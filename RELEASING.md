@@ -35,4 +35,4 @@ Each run claims its own number, so a `publish=false` run followed by a `publish=
 
 On PR and push to `master`: `go test ./...` and an amd64 docker build (no push).
 
-Woodpecker is used for **PR review** only.
+Woodpecker is used for **PR review** and for the code-vitals metrics step (`.woodpecker/code-vitals.yml`, not CI).
